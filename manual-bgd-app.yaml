@@ -7,7 +7,9 @@ metadata:
 spec:
   project: default
   source:
+
     repoURL: https://github.com/HYUNYON88251/gittos-lab.git	# ⇐ 본인의 깃허브 주소로 변경
+
     path: .
     targetRevision: main
   destination:
